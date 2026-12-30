@@ -1,0 +1,69 @@
+
+================================================================================
+MODEL PERFORMANCE SUMMARY
+================================================================================
+Generated: 2026-07-02 10:57:51
+
+1. TEST DATA INFORMATION
+--------------------------------------------------------------------------------
+   Total Samples: 100,779
+   Fire Events: 31,354 (31.11%)
+   Non-Fire Events: 69,425
+
+2. MODELS LOADED AND ANALYZED
+--------------------------------------------------------------------------------
+   Models: Random Forest, XGBoost, CatBoost
+
+3. MODEL PERFORMANCE
+--------------------------------------------------------------------------------
+
+   CatBoost:
+   • AUC: 0.9626
+   • Average Precision: 0.8819
+   • Accuracy: 0.9131
+   • Precision: 0.7993
+   • Recall: 0.9623
+   • F1 Score: 0.8733
+   • MCC: 0.8161
+   • Confusion Matrix: TP=30172, TN=61850, FP=7575, FN=1182
+
+   XGBoost:
+   • AUC: 0.9603
+   • Average Precision: 0.8793
+   • Accuracy: 0.9019
+   • Precision: 0.8278
+   • Recall: 0.8645
+   • F1 Score: 0.8457
+   • MCC: 0.7742
+   • Confusion Matrix: TP=27104, TN=63785, FP=5640, FN=4250
+
+   Random Forest:
+   • AUC: 0.9601
+   • Average Precision: 0.8772
+   • Accuracy: 0.9094
+   • Precision: 0.8104
+   • Recall: 0.9250
+   • F1 Score: 0.8639
+   • MCC: 0.8003
+   • Confusion Matrix: TP=29003, TN=62641, FP=6784, FN=2351
+
+4. LIGHTGBM PERFORMANCE (Focused)
+--------------------------------------------------------------------------------
+
+5. OUTPUT FILES
+--------------------------------------------------------------------------------
+   • ROC Curves: outputs/figures/ROC_Curves_All_Models_300dpi.png
+   • Precision-Recall Curves: outputs/figures/Precision_Recall_Curves_All_Models_300dpi.png
+   • Combined Curves: outputs/figures/Combined_ROC_PR_Curves_300dpi.png
+   • Performance Bar Chart: outputs/figures/Performance_Metrics_Bar_Chart_300dpi.png
+   • Performance Summary CSV: outputs/tables/model_performance_summary.csv
+
+6. BEST PERFORMING MODEL
+--------------------------------------------------------------------------------
+   Best by AUC: CatBoost (AUC = 0.9626)
+   Best by AP: Random Forest (AP = 0.8819)
+   Best by F1: Random Forest (F1 = 0.8733)
+
+================================================================================
+END OF REPORT
+================================================================================

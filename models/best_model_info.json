@@ -1,0 +1,8 @@
+{
+  "best_model": "CatBoost",
+  "best_auc": 0.9670996585172709,
+  "best_f1": 0.8869534146232525,
+  "best_recall": 0.9483738478437366,
+  "best_precision": 0.8330047401317169,
+  "training_time": 35.799259185791016
+}

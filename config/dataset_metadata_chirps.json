@@ -1,0 +1,52 @@
+{
+  "dataset": "CHIRPS Precipitation - 1km Grid",
+  "description": "Monthly precipitation for Ghana at 1km resolution",
+  "resolution": "0.008333\u00b0 (~1km)",
+  "grid": "842 \u00d7 602 = 506,884 cells",
+  "temporal": {
+    "start": "2001-01-01T00:00:00.000000000",
+    "end": "2024-12-01T00:00:00.000000000",
+    "steps": 288,
+    "frequency": "monthly"
+  },
+  "files": {
+    "full_netcdf": "chirps/1km_resampled/chirps_ghana_1km_2001_2024.nc",
+    "sample_parquet": "chirps/1km_resampled/chirps_1km_sample.parquet",
+    "annual_parquet": "chirps/1km_resampled/chirps_1km_annual_2001.parquet",
+    "yearly_chunks": [
+      "chirps_1km_2001.parquet",
+      "chirps_1km_2002.parquet",
+      "chirps_1km_2003.parquet",
+      "chirps_1km_2004.parquet",
+      "chirps_1km_2005.parquet",
+      "chirps_1km_2006.parquet",
+      "chirps_1km_2007.parquet",
+      "chirps_1km_2008.parquet",
+      "chirps_1km_2009.parquet",
+      "chirps_1km_2010.parquet",
+      "chirps_1km_2011.parquet",
+      "chirps_1km_2012.parquet",
+      "chirps_1km_2013.parquet",
+      "chirps_1km_2014.parquet",
+      "chirps_1km_2015.parquet",
+      "chirps_1km_2016.parquet",
+      "chirps_1km_2017.parquet",
+      "chirps_1km_2018.parquet",
+      "chirps_1km_2019.parquet",
+      "chirps_1km_2020.parquet",
+      "chirps_1km_2021.parquet",
+      "chirps_1km_2022.parquet",
+      "chirps_1km_2023.parquet",
+      "chirps_1km_2024.parquet"
+    ]
+  },
+  "columns": [
+    "time",
+    "latitude",
+    "longitude",
+    "precip_mm",
+    "year",
+    "month"
+  ],
+  "units": "precip_mm: millimeters per month"
+}

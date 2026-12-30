@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+catboost_info/
+
+# Oversized raw/master geospatial archives (>100 MB)
+*.nc
+*.gpkg
+*.tif
+*.parquet
+data/raw/
+models/random_forest_model.pkl
+models/X_*.pkl
+models/y_*.pkl
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

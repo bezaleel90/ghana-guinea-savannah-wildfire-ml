@@ -1,0 +1,63 @@
+cff-version: 1.2.0
+title: "A machine learning model for early season wildfire risk in Ghana's Guinea savannah assessing discrimination, operational prevalence, spatial transferability, and CMIP6 climate scenarios"
+message: "If you use this code, trained models, or archived outputs, please cite the Scientific Reports article and this repository."
+type: software
+doi: 10.1038/s41598-026-73176-5
+url: "https://github.com/bezaleel90/ghana-guinea-savannah-wildfire-ml"
+repository-code: "https://github.com/bezaleel90/ghana-guinea-savannah-wildfire-ml"
+authors:
+  - family-names: "Tema"
+    given-names: "Wallelgn Melese"
+    email: "wallelgn.tema@student.pauwes.dz"
+  - family-names: "Bradshaw"
+    given-names: "Stephen"
+  - family-names: "Arya"
+    given-names: "Emet"
+  - family-names: "Nuakoh"
+    given-names: "Bright Wiredu"
+  - family-names: "Awuah-Mensah"
+    given-names: "Yaw Kwaafo"
+  - family-names: "Tan"
+    given-names: "Wei Hong"
+  - family-names: "Fouedjio"
+    given-names: "Francky"
+  - family-names: "Afrifa-Yamoah"
+    given-names: "Ebenezer"
+preferred-citation:
+  type: article
+  title: "A machine learning model for early season wildfire risk in Ghana's Guinea savannah assessing discrimination, operational prevalence, spatial transferability, and CMIP6 climate scenarios"
+  journal: "Scientific Reports"
+  year: 2026
+  month: 10
+  doi: 10.1038/s41598-026-73176-5
+  url: "https://www.nature.com/articles/s41598-026-73176-5"
+  authors:
+    - family-names: "Tema"
+      given-names: "Wallelgn Melese"
+    - family-names: "Bradshaw"
+      given-names: "Stephen"
+    - family-names: "Arya"
+      given-names: "Emet"
+    - family-names: "Nuakoh"
+      given-names: "Bright Wiredu"
+    - family-names: "Awuah-Mensah"
+      given-names: "Yaw Kwaafo"
+    - family-names: "Tan"
+      given-names: "Wei Hong"
+    - family-names: "Fouedjio"
+      given-names: "Francky"
+    - family-names: "Afrifa-Yamoah"
+      given-names: "Ebenezer"
+license: MIT
+date-released: "2026-10-20"
+keywords:
+  - wildfire risk
+  - Guinea savannah
+  - Ghana
+  - machine learning
+  - CatBoost
+  - LightGBM
+  - operational prevalence
+  - spatial transferability
+  - SHAP
+  - CMIP6

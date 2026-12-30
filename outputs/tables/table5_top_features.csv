@@ -1,0 +1,11 @@
+Rank,Feature,Source
+1,sp (Surface Pressure),MLP Weights
+2,elevation,MLP Weights
+3,temp_range,MLP Weights
+4,population_density,MLP Weights
+5,precipitation_roll_mean_12,MLP Weights
+6,pdsi (Palmer Drought Severity Index),MLP Weights
+7,distance_to_settlements,MLP Weights
+8,distance_to_roads,MLP Weights
+9,slope,MLP Weights
+10,t2m_roll_min_8,MLP Weights

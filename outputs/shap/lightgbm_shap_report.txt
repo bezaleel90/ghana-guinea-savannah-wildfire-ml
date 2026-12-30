@@ -1,0 +1,48 @@
+============================================================
+SHAP ANALYSIS REPORT - LIGHTGBM
+============================================================
+
+Model: Lightgbm
+SHAP samples: 100
+Number of features: 116
+
+TOP 20 FEATURES BY MEAN |SHAP|:
+----------------------------------------
+18. temp_range                     0.109972
+12. population_density             0.058381
+29. precipitation_lag3             0.023882
+ 2. sp                             0.021307
+31. precipitation_lag8             0.011120
+62. t2m_roll_std_12                0.010925
+22. dmc                            0.010222
+20. relative_humidity              0.010138
+19. vpd                            0.007928
+64. ndvi_lag2                      0.007671
+33. precipitation_roll_mean_4      0.006805
+ 3. precipitation                  0.005944
+25. bui                            0.005233
+39. precipitation_roll_min_8       0.004497
+28. precipitation_lag2             0.003983
+60. t2m_roll_max_12                0.003716
+10. elevation                      0.003608
+91. swvl1_roll_mean_8              0.003377
+16. wind_speed                     0.003336
+ 1. d2m                            0.003253
+
+
+FWI COMPONENTS RANKING:
+----------------------------------------
+   • DMC  : Rank 22, Importance 0.010222
+   • BUI  : Rank 25, Importance 0.005233
+   • FWI  : Rank 26, Importance 0.002043
+   • ISI  : Rank 24, Importance 0.001771
+   • FFMC : Rank 21, Importance 0.001145
+   • DC   : Rank 23, Importance 0.001114
+
+
+INTERPRETATION GUIDE:
+----------------------------------------
+• Positive SHAP values increase fire risk
+• Negative SHAP values decrease fire risk
+• Feature value color: red = high, blue = low
+• Mean |SHAP| indicates overall importance

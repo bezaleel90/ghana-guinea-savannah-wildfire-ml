@@ -1,0 +1,4 @@
+Dataset,Samples,Fire Rate
+Training,"336,674",33.94%
+Validation,"62,393",33.65%
+Test,"100,931",31.10%

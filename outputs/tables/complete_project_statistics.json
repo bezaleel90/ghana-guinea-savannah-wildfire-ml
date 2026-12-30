@@ -1,0 +1,124 @@
+{
+  "study_area": {
+    "total_grid_points": 200000,
+    "north_points": 200000,
+    "lat_range": [
+      7.51,
+      11.5
+    ],
+    "lon_range": [
+      -3.49,
+      1.5
+    ],
+    "ghana_area_km2": 245961
+  },
+  "fire_occurrence": {
+    "total_fires": 971529,
+    "peak_fire_month": 12,
+    "peak_fire_count": 418131,
+    "monthly_fires": [
+      313162,
+      87114,
+      21572,
+      6906,
+      991,
+      107,
+      253,
+      727,
+      213,
+      2419,
+      119934,
+      418131
+    ]
+  },
+  "dataset": {
+    "total_features": 123,
+    "base_features": 16,
+    "derived_features": 5,
+    "fwi_features": 6,
+    "lag_features": 90,
+    "train_samples": 336674,
+    "val_samples": 62393,
+    "test_samples": 100931,
+    "train_fire_rate": 0.3394,
+    "val_fire_rate": 0.3365,
+    "test_fire_rate": 0.311
+  },
+  "model_performance": {
+    "random_forest": {
+      "auc": 0.9602,
+      "f1": 0.8646,
+      "precision": 0.8104,
+      "recall": 0.9267
+    },
+    "xgboost": {
+      "auc": 0.9615,
+      "f1": 0.8549,
+      "precision": 0.8295,
+      "recall": 0.8819
+    },
+    "lightgbm": {
+      "auc": 0.9621,
+      "f1": 0.8689,
+      "precision": 0.7913,
+      "recall": 0.9635
+    },
+    "catboost": {
+      "auc": 0.9611,
+      "f1": 0.8686,
+      "precision": 0.793,
+      "recall": 0.9602
+    },
+    "mlp": {
+      "auc": 0.9501,
+      "f1": 0.8428,
+      "precision": 0.8126,
+      "recall": 0.8754
+    },
+    "best_model": "lightgbm",
+    "best_model_auc": 0.9621
+  },
+  "feature_importance": {
+    "mlp_top10": [
+      "sp (Surface Pressure)",
+      "elevation",
+      "temp_range",
+      "population_density",
+      "precipitation_roll_mean_12",
+      "pdsi (Palmer Drought Severity Index)",
+      "distance_to_settlements",
+      "distance_to_roads",
+      "slope",
+      "t2m_roll_min_8"
+    ]
+  },
+  "future_projections": {
+    "SSP2-4.5_MPI": {
+      "early": 0.45,
+      "late": 0.52,
+      "change": 0.07,
+      "pct_change": 15.6
+    },
+    "SSP5-8.5_MPI": {
+      "early": 0.45,
+      "late": 0.61,
+      "change": 0.16,
+      "pct_change": 35.6
+    },
+    "SSP2-4.5_MRI": {
+      "early": 0.44,
+      "late": 0.51,
+      "change": 0.07,
+      "pct_change": 15.9
+    },
+    "SSP5-8.5_MRI": {
+      "early": 0.44,
+      "late": 0.59,
+      "change": 0.15,
+      "pct_change": 34.1
+    }
+  },
+  "metadata": {
+    "date": "2026-03-14"
+  }
+}

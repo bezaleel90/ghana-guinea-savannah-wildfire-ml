@@ -1,0 +1,11 @@
+Rank,Feature,Present in,Model Count
+1,temp_range,"Random Forest, XGBoost, LightGBM, CatBoost, MLP Neural Network",5
+2,population_density,"Random Forest, XGBoost, LightGBM, CatBoost, MLP Neural Network",5
+3,sp,"XGBoost, LightGBM, CatBoost, MLP Neural Network",4
+4,t2m_roll_max_12,"LightGBM, CatBoost, MLP Neural Network",3
+5,dmc,"Random Forest, XGBoost",2
+6,elevation,"LightGBM, MLP Neural Network",2
+7,pdsi,"LightGBM, MLP Neural Network",2
+8,relative_humidity,"LightGBM, CatBoost",2
+9,ndvi_lag2,"Random Forest, CatBoost",2
+10,t2m_roll_std_12,"LightGBM, CatBoost",2

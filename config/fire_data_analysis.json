@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-02-23 22:40:18",
+  "total_files": 9,
+  "primary_master": "ghana_fire_complete.nc",
+  "primary_size_mb": 0.1480112075805664,
+  "ml_ready": "fire_data_ml.csv",
+  "ml_ready_shape": [
+    1248,
+    7
+  ],
+  "total_raw_points": "6,775,440 (3 FIRMS files)",
+  "viirs_nrt_points": 45000,
+  "temporal_coverage": "2001-2024 weekly",
+  "recommendation": "Use ghana_fire_complete.nc as master for integration, fire_data_ml.csv for quick ML"
+}

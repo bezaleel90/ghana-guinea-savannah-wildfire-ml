@@ -1,0 +1,7 @@
+feature_1,feature_2,interaction_strength
+temp_range,population_density,0.2512448918556571
+temp_range,population_density,0.2512448918556571
+sp,precipitation_lag3,0.0851218310811091
+sp,precipitation_lag3,0.0851218310811091
+population_density,sp,0.050686340070936683
+population_density,sp,0.050686340070936683

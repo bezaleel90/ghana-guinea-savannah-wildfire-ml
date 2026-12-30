@@ -1,0 +1,69 @@
+{
+    "id": "eb99843a-5757-487f-a18c-7f77e70fdb3e",
+    "title": "GRID3 GHA - Settlement Extents v3.0",
+    "name": "grid3-gha-settlement-extents-v3-0",
+    "notes": "The GRID3 GHA - Settlement Extents v3.0 consists of a geographic representation of settlements in Ghana, in two forms: (1) settlement polygons, and  (2) spatial points depicting the centroids of settled grid cells at 3-arc seconds (or ~100 meters) contained within settlement polygons.   Both layers include attributes as described in the codebooks.   The current version supersedes GRID3 Ghana Settlement Extents, Version 02; the following changes were made: (1) Development of a new methodology to derive building counts and settlement polygons with open data. (2) Estimation of a probability value for settlement polygons (3) Addition of a building-area measure (4) Replacement of degree of urbanization with classification based on built-up areas, small settlement areas, and hamlets (5) Elimination of building-count ranges (6) Elimination of variable comparing to previous versions  Recommended Citation: Center for International Earth Science Information Network (CIESIN), Columbia University. 2024. GRID3 GHA - Settlement Extents v3.0. New York: GRID3. [URL]. Accessed [DAY MONTH YEAR].",
+    "dataset_source": "Center for International Earth Science Information Network (CIESIN), Columbia University",
+    "organization": "GRID3",
+    "dataset_date": "[2016-01-01T00:00:00 TO 2023-12-31T23:59:59]",
+    "last_modified": "2024-11-22T16:11:08.753425",
+    "data_update_frequency": "As needed",
+    "groups": [
+        "Ghana"
+    ],
+    "license_title": "Creative Commons Attribution Share-Alike (CC BY-SA)",
+    "methodology": "Other",
+    "methodology_other": "For more information on data inputs, methodology, and codebooks please see the Data Release Notes.",
+    "caveats": "Terms of use:\r\n\r\nUsers are free to download, store, access, use, copy, adapt, transform, alter, arrange, build upon, distribute and transmit this work and any derivative works. Attribution of the source must be provided, and further distribution of this work or derived work must maintain the same terms of data use and license as set forth in this Terms of Use.\r\n\r\nCopyright 2024. The Trustees of Columbia University in the City of New York.\r\n\r\nData license:\r\n\r\nThe data and accompanying document are licensed under a Creative Commons Attribution-ShareAlike 4.0 International, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) and specified in legal code (https://creativecommons.org/licenses/by-sa/4.0/legalcode).\r\n\r\nContacts and data queries:\r\n\r\nThe authors of this dataset appreciate feedback regarding the data, including suggestions, discovery of errors, difficulties in using the data, and format preferences. For dataset-related questions, please send an email to: info@ciesin.columbia.edu.\r\n",
+    "tags": [
+        "geodata",
+        "populated places-settlements"
+    ],
+    "resources": [
+        {
+            "created": "2024-11-22T16:09:00.553844",
+            "description": "Contains information on data inputs, methodology, and codebooks",
+            "format": "PDF",
+            "download_url": "https://data.humdata.org/dataset/eb99843a-5757-487f-a18c-7f77e70fdb3e/resource/c7b91b7b-3811-4227-ad5f-32b34ac6f0d5/download/grid3-gha-settlement-extents-v3.0-data-release-notes-.pdf",
+            "id": "c7b91b7b-3811-4227-ad5f-32b34ac6f0d5",
+            "last_modified": "2024-11-22T16:09:00.303673",
+            "metadata_modified": "2024-11-22T16:10:28.198964",
+            "microdata": false,
+            "dataset_id": "eb99843a-5757-487f-a18c-7f77e70fdb3e",
+            "resource_type": "file.upload",
+            "name": "GRID3 GHA - Settlement Extents v3.0 - Data Release Notes .pdf",
+            "mimetype": "application/pdf",
+            "size": "16.5M"
+        },
+        {
+            "created": "2024-11-22T16:10:28.210841",
+            "description": "A spatial layer representing settlement polygons",
+            "format": "Geopackage",
+            "download_url": "https://data.humdata.org/dataset/eb99843a-5757-487f-a18c-7f77e70fdb3e/resource/2fb27b6e-2653-4c8b-a408-da88335a460c/download/grid3_gha_settlement_extents_v3_0.zip",
+            "id": "2fb27b6e-2653-4c8b-a408-da88335a460c",
+            "last_modified": "2024-11-22T16:10:27.865144",
+            "metadata_modified": "2025-04-15T17:11:40.798960",
+            "microdata": false,
+            "dataset_id": "eb99843a-5757-487f-a18c-7f77e70fdb3e",
+            "resource_type": "file.upload",
+            "name": "GRID3_GHA_settlement_extents_v3_0.zip",
+            "mimetype": "application/x-zip-compressed",
+            "size": "174.5M"
+        },
+        {
+            "created": "2024-11-22T16:11:08.930578",
+            "description": "A spatial layer representing the centroids of settled grid cells",
+            "format": "Geopackage",
+            "download_url": "https://data.humdata.org/dataset/eb99843a-5757-487f-a18c-7f77e70fdb3e/resource/4b3bfe56-bafd-46ec-97ab-c994ce5428e1/download/grid3_gha_settlement_grid_v3_0.zip",
+            "id": "4b3bfe56-bafd-46ec-97ab-c994ce5428e1",
+            "last_modified": "2024-11-22T16:11:08.753425",
+            "metadata_modified": "2025-04-15T17:11:41.189884",
+            "microdata": false,
+            "dataset_id": "eb99843a-5757-487f-a18c-7f77e70fdb3e",
+            "resource_type": "file.upload",
+            "name": "GRID3_GHA_settlement_grid_v3_0.zip",
+            "mimetype": "application/x-zip-compressed",
+            "size": "83.8M"
+        }
+    ]
+}

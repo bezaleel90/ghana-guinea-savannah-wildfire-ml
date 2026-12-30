@@ -1,0 +1,2 @@
+dataset,lon_points,lat_points,resolution_deg,matches_reference
+CHIRPS (Reference),602,842,0.0083,✓

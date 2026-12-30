@@ -1,0 +1,39 @@
+FEATURE INTERACTIONS AND NON-LINEAR RELATIONSHIPS STATISTICS
+============================================================
+
+Analysis based on 1000 samples from test set
+Top 10 features analyzed
+
+NON-LINEARITY METRICS:
+----------------------------------------
+                     feature  linear_correlation  rank_correlation  nonlinearity_index  threshold  piecewise_improvement
+0                 temp_range            0.839718          0.820026            0.019692  -1.428690               0.008000
+1         population_density            0.133421          0.431856            0.298435  -0.354780               0.864966
+2                         sp            0.731038          0.739902            0.008864   0.629171               0.416041
+3         precipitation_lag3            0.771862          0.853347            0.081485  -0.240440               0.418758
+4                        dmc           -0.842627         -0.849484            0.006856   0.546724               0.618544
+5              precipitation           -0.852184         -0.793822            0.058362   0.765630               0.532020
+6   precipitation_roll_min_8            0.841522          0.774819            0.066703   1.256249               0.203626
+7            t2m_roll_std_12           -0.675679         -0.639160            0.036519   0.845555               0.540498
+8                        bui           -0.838394         -0.840363            0.001968   0.513735               0.640903
+9  precipitation_roll_mean_4            0.626006          0.519775            0.106231  -0.045057               0.611592
+
+THRESHOLD ANALYSIS:
+----------------------------------------
+              feature  threshold  shap_at_threshold      effect
+0          temp_range  -0.438598          -0.078363  increasing
+1  population_density  -0.354329          -0.282098  increasing
+2                  sp   0.808503          -0.005000  increasing
+3  precipitation_lag3  -0.510339          -0.003281  increasing
+4                 dmc  -0.288663           0.004924  decreasing
+5       precipitation   0.082165           0.013841  decreasing
+
+INTERACTION STRENGTHS:
+----------------------------------------
+            feature_1           feature_2  interaction_strength
+0          temp_range  population_density              0.251245
+3          temp_range  population_density              0.251245
+5                  sp  precipitation_lag3              0.085122
+2                  sp  precipitation_lag3              0.085122
+1  population_density                  sp              0.050686
+4  population_density                  sp              0.050686

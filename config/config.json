@@ -1,0 +1,56 @@
+{
+  "study_area": "Ghana Guinea Savannah",
+  "paths": {
+    "data_dir": "data",
+    "sample_data": "data/sample/sampled_dataset_sample.csv.gz",
+    "ablation_sample": "data/sample/ablation_sample_20pct.csv.gz",
+    "boundaries_dir": "data/boundaries",
+    "models_dir": "models",
+    "outputs_dir": "outputs",
+    "tables_dir": "outputs/tables",
+    "predictions_dir": "outputs/predictions",
+    "shap_dir": "outputs/shap",
+    "figures_dir": "outputs/figures"
+  },
+  "external_master_files": {
+    "historical_netcdf": "ghana_final_ml_ready_with_drought.nc",
+    "future_netcdf": "future_master_1km_fixed.nc",
+    "admin_boundaries_zip": "gha_admin_boundaries.shp.zip"
+  },
+  "guinea_bounds": {
+    "min_lon": -3.5,
+    "max_lon": 1.51,
+    "min_lat": 7.5,
+    "max_lat": 11.51
+  },
+  "key_locations": {
+    "Tamale": [9.4075, -0.8533],
+    "Wa": [10.05, -2.5],
+    "Yendi": [9.45, 0.01],
+    "Bole": [9.03, -2.48],
+    "Nyankpala": [9.41, -0.98],
+    "Bolgatanga": [10.78, -0.85],
+    "Navrongo": [10.88, -1.09],
+    "Damongo": [9.08, -1.82]
+  },
+  "zone_bounds": {
+    "Guinea Savannah": {
+      "min_lon": -3.5,
+      "max_lon": 1.51,
+      "min_lat": 7.5,
+      "max_lat": 11.51
+    },
+    "Forest-Savannah Mosaic": {
+      "min_lon": -3.5,
+      "max_lon": 1.51,
+      "min_lat": 6.5,
+      "max_lat": 7.5
+    },
+    "Sudan Savannah": {
+      "min_lon": -3.5,
+      "max_lon": 1.51,
+      "min_lat": 11.51,
+      "max_lat": 11.51
+    }
+  }
+}

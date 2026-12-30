@@ -1,0 +1,48 @@
+============================================================
+SHAP ANALYSIS REPORT - CATBOOST
+============================================================
+
+Model: Catboost
+SHAP samples: 100
+Number of features: 116
+
+TOP 20 FEATURES BY MEAN |SHAP|:
+----------------------------------------
+12. population_density             0.088391
+ 2. sp                             0.030227
+20. relative_humidity              0.022816
+64. ndvi_lag2                      0.014324
+22. dmc                            0.013508
+18. temp_range                     0.013313
+62. t2m_roll_std_12                0.012259
+25. bui                            0.009140
+55. t2m_roll_mean_8                0.008545
+84. swvl1_lag4                     0.008055
+19. vpd                            0.008011
+33. precipitation_roll_mean_4      0.005479
+102. swvl2_lag4                     0.005092
+ 1. d2m                            0.005084
+100. swvl2_lag2                     0.005029
+23. dc                             0.004919
+60. t2m_roll_max_12                0.004916
+40. precipitation_roll_std_8       0.004904
+110. swvl2_roll_max_8               0.004587
+49. t2m_lag8                       0.004428
+
+
+FWI COMPONENTS RANKING:
+----------------------------------------
+   • DMC  : Rank 22, Importance 0.013508
+   • BUI  : Rank 25, Importance 0.009140
+   • DC   : Rank 23, Importance 0.004919
+   • ISI  : Rank 24, Importance 0.000509
+   • FFMC : Rank 21, Importance 0.000467
+   • FWI  : Rank 26, Importance 0.000446
+
+
+INTERPRETATION GUIDE:
+----------------------------------------
+• Positive SHAP values increase fire risk
+• Negative SHAP values decrease fire risk
+• Feature value color: red = high, blue = low
+• Mean |SHAP| indicates overall importance
